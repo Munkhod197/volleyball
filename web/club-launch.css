@@ -1,0 +1,19 @@
+    html, body { margin: 0; background: #05192d; }
+    #club-launch {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      display: grid;
+      place-content: center;
+      justify-items: center;
+      gap: 16px;
+      padding: 24px;
+      background: radial-gradient(ellipse at center, #122f4a, #05192d 70%);
+      color: #fff;
+      font: 600 1rem/1.4 system-ui, sans-serif;
+      text-align: center;
+    }
+    #club-launch img { width: 84px; height: 84px; }
+    #club-launch strong { font-size: clamp(1.5rem, 5vw, 2rem); }
+    #club-launch span { font-size: .875rem; color: #d7e6f5; }
+.club-launch-fallback { position: fixed; bottom: 24px; inset-inline: 24px; z-index: 2; text-align: center; color: #d7e6f5; font: 1rem system-ui; }

@@ -1,0 +1,35 @@
+{
+    "name": "UB Volleyball Club",
+    "short_name": "UB Volleyball",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#05192D",
+    "theme_color": "#05192D",
+    "description": "UB Volleyball Club-ийн бэлтгэл, ирц, гишүүнчлэл.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
